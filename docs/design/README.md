@@ -1,6 +1,6 @@
 # Design screenshots
 
-Screens captured from the Bookworm interactive prototype (Claude Design canvas) on 2026-12-01. Issues link to these images as the visual reference for each UI task.
+Screens captured from the Bookworm interactive prototype (Claude Design canvas). Issues link to these images as the visual reference for each UI task.
 
 - `web-*`: desktop website (1440 px wide; phone-width variant marked `phone`)
 - `auth-*`: desktop log-in and create-account page
