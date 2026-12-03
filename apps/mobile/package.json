@@ -1,0 +1,8 @@
+{
+  "name": "@bookworm/mobile",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"mobile: nothing to build yet\""
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@bookworm/shared",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"shared: nothing to build yet\""
+  }
+}
