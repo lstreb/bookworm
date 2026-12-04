@@ -2,7 +2,13 @@
   "name": "@bookworm/shared",
   "version": "0.0.0",
   "private": true,
+  "prettier": "@bookworm/config/prettier",
   "scripts": {
-    "build": "echo \"shared: nothing to build yet\""
+    "build": "echo \"web: nothing to build yet\"",
+    "typecheck": "tsc",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@bookworm/config": "*"
   }
 }

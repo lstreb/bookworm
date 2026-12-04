@@ -2,7 +2,21 @@
   "name": "@bookworm/config",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./eslint": "./eslint.js",
+    "./prettier": "./prettier.js"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-import-x": "^4.18.1",
+    "prettier": "^3.10.2",
+    "typescript-eslint": "^8.74.0"
+  },
   "scripts": {
-    "build": "echo \"config: nothing to build yet\""
+    "lint": "eslint ."
   }
 }

@@ -1,0 +1,4 @@
+{
+  "extends": "@bookworm/config/tsconfig.base.json",
+  "include": ["src"]
+}

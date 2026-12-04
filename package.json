@@ -9,14 +9,26 @@
     "apps/*",
     "packages/*"
   ],
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*": "prettier --write --ignore-unknown"
+  },
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
-    "test": "turbo run test"
+    "test": "turbo run test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "simple-git-hooks"
   },
   "devDependencies": {
-    "turbo": "^2.11.13"
+    "lint-staged": "^17.6.3",
+    "simple-git-hooks": "^2.14.0",
+    "turbo": "^2.11.13",
+    "typescript": "^6.0.3"
   }
 }
